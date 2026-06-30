@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Legacy WordPress export — not part of the Next.js app.
+    "wp-content/**",
+    "public/wp-content/**",
   ]),
 ]);
 
