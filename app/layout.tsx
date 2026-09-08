@@ -17,6 +17,15 @@ export const metadata: Metadata = {
   title: "C. Jackson Contractors, Inc. | Custom Woodworking & Contracting",
   description:
     "Over 20 years of contracting experience serving the Philadelphia area. Custom cabinetry, renovations, built-ins, woodwork and exterior craftsmanship.",
+  icons: {
+    icon: [
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
